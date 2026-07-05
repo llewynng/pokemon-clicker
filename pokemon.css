@@ -1,0 +1,220 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #3b4cca,
+            #ffde00
+        );
+}
+
+.container {
+    width: 1400px;
+
+    display: flex;
+    gap: 20px;
+}
+
+/* =======================
+   PANELS
+======================= */
+
+.main,
+.panel {
+    background: white;
+
+    border-radius: 20px;
+
+    padding: 20px;
+
+    box-shadow:
+        0 10px 30px
+        rgba(0,0,0,0.3);
+}
+
+.main {
+    flex: 2;
+}
+
+.panel {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+}
+
+/* =======================
+   TITLE
+======================= */
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* =======================
+   GAME ROWS
+======================= */
+
+.row {
+    margin-bottom: 12px;
+}
+
+.row-inner {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    background: #f2f2f2;
+
+    padding: 10px;
+
+    border-radius: 10px;
+}
+
+.left {
+    flex: 1;
+}
+
+.right {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+/* =======================
+   BUTTONS
+======================= */
+
+button {
+
+    padding: 8px 12px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    background: #ff0000;
+
+    color: white;
+
+    transition: 0.2s;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+#tabScreen {
+
+    background: white;
+
+    border-radius: 20px;
+
+    padding: 30px;
+
+    box-shadow:
+        0 10px 30px
+        rgba(0,0,0,0.3);
+
+    min-height: 600px;
+}
+
+#tabScreen h1 {
+    margin-bottom: 20px;
+}
+
+/* =======================
+   TABS
+======================= */
+
+.tabs {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 6px;
+
+    margin-bottom: 20px;
+}
+
+.tab-button {
+
+    background: #3b4cca;
+
+    color: white;
+
+    padding: 10px 14px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+}
+
+.tab-button.active {
+
+    background: #ff0000;
+}
+
+/* =======================
+   PANEL
+======================= */
+
+.panel-content {
+    flex: 1;
+}
+
+.tab-section h2 {
+    margin-bottom: 15px;
+}
+
+/* =======================
+   UPGRADES
+======================= */
+
+.upgrade {
+
+    background: #f2f2f2;
+
+    padding: 10px;
+
+    margin-bottom: 10px;
+
+    border-radius: 10px;
+}
+
+.upgrade-row {
+
+    display: flex;
+
+    justify-content: space-between;
+}
+
+/* =======================
+   UTIL
+======================= */
+
+.hidden {
+    display: none;
+}

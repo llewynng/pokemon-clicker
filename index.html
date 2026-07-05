@@ -1,0 +1,228 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokémon Clicker</title>
+
+    <link rel="stylesheet" href="pokemon.css">
+    <script src="pokemon.js" defer></script>
+</head>
+
+<body>
+
+    <div class="wrapper">
+
+        <!-- ======================
+             TOP BAR
+        ======================= -->
+
+        <div class="topbar">
+
+            <button class="tab-button">
+                Upgrades 🛒
+            </button>
+
+            <button class="tab-button">
+                Achievements 🏆
+            </button>
+
+            <button class="tab-button">
+                Statistics 📊
+            </button>
+
+            <button class="tab-button">
+                Settings ⚙️
+            </button>
+
+            <button class="tab-button">
+                About ❓
+            </button>
+
+        </div>
+
+        <!-- ======================
+             MAIN CONTENT
+        ======================= -->
+
+        <div class="container">
+
+            <!-- ======================
+                 GAME PANEL
+            ======================= -->
+
+            <div class="main">
+
+                <h1>⚡ Pokémon Clicker ⚡</h1>
+
+                <!-- POKEMON -->
+
+                <div class="row">
+
+                    <div class="row-inner">
+
+                        <div class="left">
+                            <p id="pokemonText">
+                                Pokémon: 0
+                            </p>
+                        </div>
+
+                        <div class="right">
+                            <button onclick="pokemonClick()">
+                                Catch
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- TRAINER -->
+
+                <div id="trainerRow" class="row hidden">
+
+                    <div class="row-inner">
+
+                        <div class="left">
+                            <p id="trainerText">
+                                Trainer: 0
+                            </p>
+                        </div>
+
+                        <div class="right">
+                            <p id="trainerCostText">
+                                Cost: 50
+                            </p>
+
+                            <button onclick="buyTrainer()">
+                                Buy
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- PROFESSOR -->
+
+                <div id="professorRow" class="row hidden">
+
+                    <div class="row-inner">
+
+                        <div class="left">
+                            <p id="professorText">
+                                Professor: 0
+                            </p>
+                        </div>
+
+                        <div class="right">
+                            <p id="professorCostText">
+                                Cost: 1000
+                            </p>
+
+                            <button onclick="buyProfessor()">
+                                Buy
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- TOWN -->
+
+                <div id="townRow" class="row hidden">
+
+                    <div class="row-inner">
+
+                        <div class="left">
+                            <p id="townText">
+                                Town: 0
+                            </p>
+                        </div>
+
+                        <div class="right">
+                            <p id="townCostText">
+                                Cost: 5000000
+                            </p>
+
+                            <button onclick="buyTown()">
+                                Buy
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- REGION -->
+
+                <div id="regionRow" class="row hidden">
+
+                    <div class="row-inner">
+
+                        <div class="left">
+                            <p id="regionText">
+                                Region: 0
+                            </p>
+                        </div>
+
+                        <div class="right">
+                            <p id="regionCostText">
+                                Cost: 1000000000
+                            </p>
+
+                            <button onclick="buyRegion()">
+                                Buy
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ======================
+                 RIGHT PANEL
+            ======================= -->
+
+            <div class="panel">
+
+                <div class="panel-content">
+
+                    <h2>
+                        Shop
+                    </h2>
+
+                    <div id="upgradeContainer">
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div id="tabScreen" class="hidden">
+
+            <div id="tabContent">
+
+                <h1 id="tabTitle">
+                    Placeholder
+                </h1>
+
+            <p>
+                Content coming soon...
+            </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
